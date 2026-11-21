@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T22:06:59.593680+00:00",
+  "generated_at": "2026-11-21T20:46:34.653195+00:00",
   "years": {
     "2014": {
       "Ride": {
@@ -16295,6 +16295,15 @@
           "distance": 2589.7,
           "elevation_gain": 92.0,
           "moving_time": 2699.0
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "21068951981"
+          ],
+          "count": 1,
+          "distance": 2650.0,
+          "elevation_gain": 81.0,
+          "moving_time": 2398.0
         }
       },
       "Pilates": {
@@ -17698,6 +17707,15 @@
           "distance": 16014.0,
           "elevation_gain": 122.0,
           "moving_time": 4761.0
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "21066747196"
+          ],
+          "count": 1,
+          "distance": 12016.6,
+          "elevation_gain": 79.0,
+          "moving_time": 3479.0
         }
       },
       "Swim": {
@@ -19670,6 +19688,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1984.0
+        },
+        "2026-11-21": {
+          "activity_ids": [
+            "21070046698"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2564.0
         }
       },
       "Workout": {
