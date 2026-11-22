@@ -32238,5 +32238,44 @@
     "start_date_local": "2026-11-21T11:46:43Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-22",
+    "distance": 21253.9,
+    "elevation_gain": 147.0,
+    "id": "21079226922",
+    "moving_time": 2100.0,
+    "name": "ROUVY - Tea & Biscuits Lite | Ric Stern",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-22T06:46:43Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-22",
+    "distance": 34701.6,
+    "elevation_gain": 299.0,
+    "id": "21079549885",
+    "moving_time": 3107.0,
+    "name": "ROUVY - Group Ride: TICCC & THE CRAZY CATZ (Sun) Group ride with \u2018Flamme Rouge\u2019 sprint finish 2.8w/kg",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-22T07:31:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-22",
+    "distance": 3898.4,
+    "elevation_gain": 154.0,
+    "id": "21082370793",
+    "moving_time": 3437.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-11-22T10:20:50Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
