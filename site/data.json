@@ -17380,6 +17380,13 @@
       "subtype": "Hike",
       "type": "Hike",
       "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "hour": 8,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -35107,6 +35114,15 @@
           "distance": 12016.6,
           "elevation_gain": 79.0,
           "moving_time": 3479.0
+        },
+        "2026-11-24": {
+          "activity_ids": [
+            "21105134892"
+          ],
+          "count": 1,
+          "distance": 18252.0,
+          "elevation_gain": 79.0,
+          "moving_time": 5354.0
         }
       },
       "Swim": {
@@ -37171,7 +37187,7 @@
       }
     }
   },
-  "generated_at": "2026-11-24T02:00:00.782847+00:00",
+  "generated_at": "2026-11-24T23:45:34.040103+00:00",
   "other_bucket": "OtherSports",
   "repo": "M4l3k0/git-sweaty",
   "source": "strava",
