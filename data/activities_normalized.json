@@ -32342,5 +32342,18 @@
     "start_date_local": "2026-11-26T11:07:30Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-27",
+    "distance": 4000.0,
+    "elevation_gain": 0.0,
+    "id": "21140213338",
+    "moving_time": 4176.0,
+    "name": "Morning Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-11-27T06:46:32Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
