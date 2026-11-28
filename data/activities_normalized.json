@@ -32355,5 +32355,18 @@
     "start_date_local": "2026-11-27T06:46:32Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 15395.4,
+    "elevation_gain": 1125.0,
+    "id": "21150818208",
+    "moving_time": 4029.0,
+    "name": "ROUVY - Race: MOVEMBER ALPE D'HUEZ with TICCC & THE CRAZY CATZ",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T08:01:00Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
