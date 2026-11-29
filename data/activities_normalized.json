@@ -32368,5 +32368,44 @@
     "start_date_local": "2026-11-28T08:01:00Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 15513.4,
+    "elevation_gain": 225.0,
+    "id": "21161735270",
+    "moving_time": 1734.0,
+    "name": "ROUVY - Dalai Lama road | India",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T06:44:51Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 33410.3,
+    "elevation_gain": 238.0,
+    "id": "21162026402",
+    "moving_time": 2640.0,
+    "name": "ROUVY - Group Ride: TICCC & THE CRAZY CATZ (Sun) Group ride with \u2018Flamme Rouge\u2019 sprint finish 2.8w/kg",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T07:31:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21168347800",
+    "moving_time": 2428.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-29T15:46:09Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

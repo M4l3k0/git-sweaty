@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:01:23.136312+00:00",
+  "generated_at": "2026-11-29T22:01:03.953128+00:00",
   "years": {
     "2014": {
       "Ride": {
@@ -19169,6 +19169,16 @@
           "distance": 15395.4,
           "elevation_gain": 1125.0,
           "moving_time": 4029.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21161735270",
+            "21162026402"
+          ],
+          "count": 2,
+          "distance": 48923.700000000004,
+          "elevation_gain": 463.0,
+          "moving_time": 4374.0
         }
       },
       "Walk": {
@@ -19779,6 +19789,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2123.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21168347800"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2428.0
         }
       },
       "Workout": {
