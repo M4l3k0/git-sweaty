@@ -32485,5 +32485,31 @@
     "start_date_local": "2026-12-04T08:39:22Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 14019.0,
+    "elevation_gain": 105.0,
+    "id": "21233896948",
+    "moving_time": 3960.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T07:11:34Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 7749.0,
+    "elevation_gain": 65.0,
+    "id": "21237554253",
+    "moving_time": 6695.0,
+    "name": "Hike with the Beavers",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-05T10:36:14Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
