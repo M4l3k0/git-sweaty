@@ -32511,5 +32511,44 @@
     "start_date_local": "2026-12-05T10:36:14Z",
     "type": "Hike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 27090.1,
+    "elevation_gain": 95.0,
+    "id": "21254352901",
+    "moving_time": 2353.0,
+    "name": "ROUVY - Lago di Garda | Italy",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T19:39:44Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 12950.0,
+    "elevation_gain": 311.0,
+    "id": "21254586424",
+    "moving_time": 1644.0,
+    "name": "ROUVY - Gumbok Rangan | India",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T20:24:37Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 5345.3,
+    "elevation_gain": 81.0,
+    "id": "21254704565",
+    "moving_time": 900.0,
+    "name": "ROUVY - 15 Minute Cool-down",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-06T20:54:09Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
