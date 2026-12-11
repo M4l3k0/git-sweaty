@@ -32589,5 +32589,18 @@
     "start_date_local": "2026-12-09T08:54:44Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 111668.0,
+    "elevation_gain": 99.0,
+    "id": "21295179040",
+    "moving_time": 10797.0,
+    "name": "ROUVY - Three Strikes, Still Zone 2-ish",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T07:01:06Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
