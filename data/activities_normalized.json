@@ -32641,5 +32641,44 @@
     "start_date_local": "2026-12-12T06:32:22Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 19916.3,
+    "elevation_gain": 216.0,
+    "id": "21327448593",
+    "moving_time": 1895.0,
+    "name": "ROUVY - Ruta Puerto Bertrand | Patagonia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T06:45:24Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 34000.2,
+    "elevation_gain": 281.0,
+    "id": "21327740994",
+    "moving_time": 3029.0,
+    "name": "ROUVY - Group Ride: TICCC & THE CRAZY CATZ (Sun) Group ride with \u2018Flamme Rouge\u2019 sprint finish 2.8w/kg",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T07:31:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21333804469",
+    "moving_time": 2527.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-13T15:30:21Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
