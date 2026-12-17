@@ -32732,5 +32732,31 @@
     "start_date_local": "2026-12-16T10:43:00Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 119146.0,
+    "elevation_gain": 314.0,
+    "id": "21375440600",
+    "moving_time": 11704.0,
+    "name": "ROUVY - 195 Minutes of Regret",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-17T06:59:37Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 2508.4,
+    "elevation_gain": 33.0,
+    "id": "21375662201",
+    "moving_time": 687.0,
+    "name": "Mini Brick Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-17T10:31:19Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
