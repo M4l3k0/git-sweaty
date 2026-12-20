@@ -32784,5 +32784,70 @@
     "start_date_local": "2026-12-19T07:21:12Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 20489.0,
+    "elevation_gain": 292.0,
+    "id": "21405832980",
+    "moving_time": 1962.0,
+    "name": "ROUVY - Chacabuco Valley | Patagonia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T06:28:26Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 7525.7,
+    "elevation_gain": 76.0,
+    "id": "21405896665",
+    "moving_time": 900.0,
+    "name": "ROUVY - Zippy Warm-up",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T07:05:09Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 32600.2,
+    "elevation_gain": 226.0,
+    "id": "21406135936",
+    "moving_time": 2614.0,
+    "name": "ROUVY - Group Ride: TICCC & THE CRAZY CATZ (Sun) ride with \u2018Flamme Rouge\u2019 sprint finish 2.8w/kg",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T07:31:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 4469.2,
+    "elevation_gain": 26.0,
+    "id": "21410925092",
+    "moving_time": 3413.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-20T13:28:45Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21411771052",
+    "moving_time": 2688.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-20T15:13:38Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
