@@ -32888,5 +32888,31 @@
     "start_date_local": "2026-12-23T15:27:51Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 20064.6,
+    "elevation_gain": 126.0,
+    "id": "21450987400",
+    "moving_time": 1775.0,
+    "name": "ROUVY - Ruta contao | Patagonia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T07:19:50Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 41601.9,
+    "elevation_gain": 590.0,
+    "id": "21451666817",
+    "moving_time": 5400.0,
+    "name": "ROUVY - Above the Limit",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T07:52:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
