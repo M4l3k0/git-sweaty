@@ -32940,5 +32940,18 @@
     "start_date_local": "2026-12-25T17:32:17Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 10706.0,
+    "elevation_gain": 58.0,
+    "id": "21473298740",
+    "moving_time": 3043.0,
+    "name": "Wet Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T12:11:46Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
