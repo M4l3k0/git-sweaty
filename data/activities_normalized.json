@@ -32953,5 +32953,44 @@
     "start_date_local": "2026-12-26T12:11:46Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 18501.8,
+    "elevation_gain": 217.0,
+    "id": "21481088640",
+    "moving_time": 1812.0,
+    "name": "ROUVY - Los Gigantes | Tenerife",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T06:51:09Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 18230.2,
+    "elevation_gain": 551.0,
+    "id": "21481355554",
+    "moving_time": 2951.0,
+    "name": "ROUVY - Group Ride: TICCC & THE CRAZY CATZ (Sun) ride with \u2018Flamme Rouge\u2019 sprint finish 2.8w/kg",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T07:31:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 2455.0,
+    "elevation_gain": 80.0,
+    "id": "21483734446",
+    "moving_time": 2246.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-27T10:35:26Z",
+    "type": "Hike",
+    "year": 2026
   }
 ]
