@@ -33018,5 +33018,18 @@
     "start_date_local": "2026-12-30T06:47:43Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 128972.0,
+    "elevation_gain": 399.0,
+    "id": "21531542724",
+    "moving_time": 12589.0,
+    "name": "ROUVY - The Slog",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-31T06:38:43Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
